@@ -33,7 +33,7 @@ bass "says" its name: *yoi*, *wow*, *ah-oh-oo*. Made by Vowelwave.
 Play bass notes around C1–C3 (the vowels are tuned for C2). Put an LFO or an envelope on wavetable position so the table
 moves from its first frame to its last. Add a little unison and a low-pass filter. For a growl, drive the filter.
 
-Step-by-step for Vital: https://vowelwave.netlify.app/talking-bass-vital/?utm_source=github-own&utm_medium=content
+Step-by-step for Vital: https://vowelwave.netlify.app/talking-bass-vital/?utm_source=github-own&utm_medium=content&utm_campaign=020-talking-bass-tables
 
 ## How they are made
 
@@ -48,7 +48,7 @@ themselves (alone or inside another sample or preset pack); link here instead.
 ## The full pack
 
 48 tables with one Vital preset per table (macro 1 = vowel, macro 2 = growl) and an audio preview of each, $12 pre-order:
-https://vowelwave.netlify.app/?utm_source=github-own&utm_medium=content
+https://vowelwave.netlify.app/?utm_source=github-own&utm_medium=content&utm_campaign=020-talking-bass-tables
 
 ---
 
