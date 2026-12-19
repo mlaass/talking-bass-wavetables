@@ -1,0 +1,9 @@
+Talking bass wavetables (free sampler) - Copyright (c) 2026 Top Focus LLC (Vowelwave)
+
+You may use these wavetables, and sounds made with them, in your own music and productions, including commercial
+releases, free of charge and without credit.
+
+You may not sell, sublicense or redistribute the wavetable files themselves, alone or as part of another sample,
+wavetable or preset collection. Link to https://github.com/mlaass/talking-bass-wavetables instead.
+
+The files are provided "as is", without warranty of any kind.
